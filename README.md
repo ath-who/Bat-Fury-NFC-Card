@@ -12,6 +12,6 @@ The BOM file has is also there
 but the more detailed breakdown image is this : ``
 
 ## Project Images
-* **Schematic:** `![Schematic](Schema.png)`
-* **PCB Layout:** `![PCB Layout](pcb.png)`
-* **3D Render:** `![3D Render](rendered.png)`
+* **Schematic:** ![Schematic](Schema.png)
+* **PCB Layout:** ![PCB Layout](pcb.png)
+* **3D Render:** ![3D Render](rendered.png)
