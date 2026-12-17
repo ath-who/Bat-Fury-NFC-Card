@@ -7,6 +7,7 @@ its mostly a cool thing rather than a functional thing
 
 LIKE IMAGINE SOMEONE ASKS UR MOBILE NUMBER AND YOU PULL UP WITH THE BAT-FURY !!!!!
 
+the "production" folder contains all the files needed to get this made
 
 The BOM file has is also there
 but the more detailed breakdown image is this
