@@ -9,9 +9,14 @@ LIKE IMAGINE SOMEONE ASKS UR MOBILE NUMBER AND YOU PULL UP WITH THE BAT-FURY !!!
 
 
 The BOM file has is also there
-but the more detailed breakdown image is this : ``
+but the more detailed breakdown image is this
+costbreakdown: ![costbreakdown](Cost_Breakdown.png)
 
 ## Project Images
 * **Schematic:** ![Schematic](Schema.png)
+
+  
 * **PCB Layout:** ![PCB Layout](pcb.png)
+
+
 * **3D Render:** ![3D Render](rendered.png)
